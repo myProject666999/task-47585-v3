@@ -4,3 +4,28 @@
 *.key
 secrets/
 *.token
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local run artifacts (scripts write these; reports are generated, not committed)
+runs/
+results/
+checkpoints/
+*.pt
+*.pth
+*.log
+/tmp/
+
+# OS
+.DS_Store

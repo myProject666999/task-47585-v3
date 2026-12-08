@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gradsync"
+version = "1.0.0"
+description = "CPU/gloo gradient synchronization library with error-feedback compression"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.0", "numpy>=1.24"]
+
+[tool.setuptools]
+packages = ["gradsync"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
